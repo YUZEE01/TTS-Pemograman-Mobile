@@ -35,7 +35,6 @@
         android:id="@+id/btn_buka_dokumentasi"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/btn_docs"
-        app:icon="@android:drawable/ic_menu_search" />
+        android:text="@string/btn_docs" />
 
 </LinearLayout>
