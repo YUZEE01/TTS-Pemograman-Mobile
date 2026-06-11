@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">TTU</string>
+    <string name="title_dashboard">EduDashboard</string>
+    <string name="lang_label">EN</string>
+    <string name="nama_profile">Name</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="account">Account</string>
+
+    <string name="label_nim">NIM</string>
+    <string name="label_ipk">GPA</string>
+    <string name="simpan_profile">SAVE PROFILE</string>
+
+    <string name="ringkasan">Course Summary:</string>
+    <string name="ringkasan1">- Layout and View (Constraint Layout)</string>
+    <string name="ringkasan2">- ViewBinding Interaction</string>
+    <string name="ringkasan3">- Intent</string>
+    <string name="ringkasan4">- Fragment Lifecycle</string>
+
+    <string name="btn_docs">OPEN DOCUMENTATION</string>
+
+    <string name="detail_title">Account Detail</string>
+    <string name="detail_nama">Name: %1$s</string>
+    <string name="detail_nim">NIM: %1$s</string>
+    <string name="detail_ipk">GPA: %1$s</string>
+    <string name="btn_back">Back</string>
+
+    <string name="error_empty_name">Name cannot be empty</string>
+    <string name="error_empty_nim">NIM cannot be empty</string>
+    <string name="error_empty_ipk">GPA cannot be empty</string>
+    <string name="error_invalid_ipk">GPA must be between 0.00 and 4.00</string>
+    <string name="error_no_browser">No browser found</string>
+</resources>

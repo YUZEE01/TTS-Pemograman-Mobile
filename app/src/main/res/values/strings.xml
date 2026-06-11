@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">TTU</string>
+
+    <string name="title_dashboard">EduDashboard</string>
+    <string name="lang_label">ID</string>
+    <string name="nama_profile">Nama</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="account">Akun</string>
+
+    <string name="label_nim">NIM</string>
+    <string name="label_ipk">IPK</string>
+    <string name="simpan_profile">SIMPAN PROFIL</string>
+
+    <string name="ringkasan">Ringkasan Matakuliah:</string>
+    <string name="ringkasan1">- Layout dan View (Constraint Layout)</string>
+    <string name="ringkasan2">- ViewBinding Interaction</string>
+    <string name="ringkasan3">- Intent</string>
+    <string name="ringkasan4">- Fragment Lifecycle</string>
+
+    <string name="btn_docs">BUKA DOKUMENTASI</string>
+
+    <string name="detail_title">Detail Akun</string>
+    <string name="detail_nama">Nama: %1$s</string>
+    <string name="detail_nim">NIM: %1$s</string>
+    <string name="detail_ipk">IPK: %1$s</string>
+    <string name="btn_back">Kembali</string>
+
+    <string name="error_empty_name">Nama tidak boleh kosong</string>
+    <string name="error_empty_nim">NIM tidak boleh kosong</string>
+    <string name="error_empty_ipk">IPK tidak boleh kosong</string>
+    <string name="error_invalid_ipk">IPK harus antara 0.00 dan 4.00</string>
+    <string name="error_no_browser">Tidak ada browser ditemukan</string>
+</resources>
